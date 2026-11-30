@@ -62,8 +62,10 @@ QuanLyChuyenBayNoiDia/
 │   ├── Validation.cpp                  # Cài đặt chức năng kiểm tra ràng buộc và chuẩn hóa dữ liệu
 │   ├── UI_Menu.cpp                     # Cài đặt cơ chế tương tác trong giao diện ứng dụng console
 │   └── main.cpp                        # Điểm khởi chạy và điều phối luồng hoạt động chính của chương trình
-│                            
-└── README.md                           # Giới thiệu chương trình hệ thống và hướng dẫn biên dịch, cài đặt
+│
+├── README.md                           # Giới thiệu chương trình hệ thống và hướng dẫn biên dịch, cài đặt
+│
+└── run.bat                             # Tự động biên dịch và khởi chạy dự án chỉ bằng cú nhấp đúp chuột         
 ```
 
 HƯỚNG DẪN QUY TRÌNH LÀM VIỆC GITHUB:
