@@ -35,7 +35,7 @@ QuanLyChuyenBayNoiDia/
 │
 ├── data/                               # Cơ sở dữ liệu dạng văn bản và tệp lưu trữ thông tin vé
 │   ├── DATA_VE/                        # Thư mục chứa các phiếu thông tin vé riêng lẻ (<MãVé>.txt)
-│   ├── Admin.txt                       # Lưu thông tintài khoản và mật khẩu của Quản trị viên
+│   ├── Admin.txt                       # Lưu thông tin tài khoản và mật khẩu của Quản trị viên
 │   ├── MayBay.txt                      # Lưu thông tin số hiệu máy bay và số lượng chỗ ngồi trong máy bay
 │   ├── ChuyenBay.txt                   # Lưu thông tin danh sách các chuyến bay nội địa
 │   └── KhachHang.txt                   # Lưu thông tin danh sách các khách hàng đã đặt vé thành công                     
